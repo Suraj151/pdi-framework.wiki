@@ -1,4 +1,4 @@
-# Common configs
+# Common Configs
 
 Common file contains mostly enable/disable actions for features and services,
 for example below directives used to enable or disable GPIO / MQTT services are found in common config file
