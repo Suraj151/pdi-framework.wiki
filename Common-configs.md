@@ -94,3 +94,53 @@ This config used to define flash button pin on device to which switch is connect
 #define FLASH_KEY_PRESS_DURATION  MILLISECOND_DURATION_1000
 #define FLASH_KEY_PRESS_COUNT_THR 5
 ```
+#### WiFi/Internet Connectivity Duration
+**WIFI_STATION_CONNECT_ATTEMPT_TIMEOUT** decides the amount of timeout seconds for which device will try to connect to station network.
+**WIFI_CONNECTIVITY_CHECK_DURATION** decides wifi connectivity check cycle i.e. after every this duration device checks whether it is connected to station or not. If not then it will try to reconnect.
+**INTERNET_CONNECTIVITY_CHECK_DURATION** decides duration cycle to check internet availability on connected network
+```c
+/**
+ * @define wifi & internet connectivity check cycle durations
+ */
+#define WIFI_STATION_CONNECT_ATTEMPT_TIMEOUT 5  // will try to connect within this seconds
+#define WIFI_CONNECTIVITY_CHECK_DURATION MILLISECOND_DURATION_10000
+#define INTERNET_CONNECTIVITY_CHECK_DURATION WIFI_CONNECTIVITY_CHECK_DURATION
+```
+
+#### NAPT feature configs
+These settings made available on lwip variants. It check which lwip version is running and based on that decides whether to enable napt feature for framework
+```c
+/**
+ * @define network address & port translation feature
+ */
+#if IP_NAPT && LWIP_VERSION_MAJOR==1
+  #define ENABLE_NAPT_FEATURE
+#elif IP_NAPT && LWIP_VERSION_MAJOR==2
+  #define ENABLE_NAPT_FEATURE_LWIP_V2
+#endif
+
+#if defined( ENABLE_NAPT_FEATURE ) || defined( ENABLE_NAPT_FEATURE_LWIP_V2 )
+  #define NAPT_INIT_DURATION_AFTER_WIFI_CONNECT MILLISECOND_DURATION_5000
+#endif
+```
+
+#### Username/Password
+These are default username and password, you can change them as per yours
+```c
+/**
+ * @define default username/ssid and password
+ */
+#define USER            "esp8266Stack"
+#define PASSPHRASE      "espStack@8266"
+```
+
+#### Task Scheduler Configs
+Here we can define how much task scheduler can keep in their task queues. Factory reset tasks are special tasks which runs only on factory reset event
+```c
+/**
+ * max tasks and callbacks
+ */
+#define MAX_SCHEDULABLE_TASKS	25
+#define MAX_FACTORY_RESET_CALLBACKS	MAX_SCHEDULABLE_TASKS
+#define MAX_EVENT_CALLBACK_TASKS	MAX_SCHEDULABLE_TASKS
+```
