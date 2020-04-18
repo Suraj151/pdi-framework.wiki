@@ -49,17 +49,48 @@ To avoid this in normal conditions we have to enable this option. there are stil
 #define IGNORE_FREE_RELAY_CONNECTIONS
 ```
 
-#### Toggling subnetting (disabled by default)
+#### Toggle subnetting (disabled by default)
 As we discussed above about free relay connections using same ssid for esp's in network, this config is used to enable dynamic subnetting. 
 
 Now what it does, actually whenever esp change its connections to another router ( due to internet unavailability on existing router ) then whatever sub network ip it gets from router ( another esp can also be router in ap mode ) it takes that idea of routers network and creates its own sub network by adding +1 to its subnet octet
 
 e.g. if device get 192.168.0.1 with subnet mask of 255.255.255.0 then it start its network with 192.168.1.1 with same subnet mask
 
-with this we can also get to know that at which hope a corresponding device is operating at
+with this we can also get to know that at which hop a corresponding device is operating
 ```c
 /**
  * enable/disable network subnetting ( dynamically set ap subnet,gateway etc. )
  */
 // #define ENABLE_DYNAMIC_SUBNETTING
+```
+
+#### Toggle Internet Based Connections (disabled by default)
+In free relay network discussed above we can enable internet based connection ability by uncommenting below directive.
+It simply ping google public DNS ip internally to decide whether it has internet or not. If it found not connected to internet around 1 minute then it put current router in block list ( for temporary period ) and then switch to new networks provided by other routers
+```c
+/**
+ * enable/disable internet availability based station connections
+ */
+// #define ENABLE_INTERNET_BASED_CONNECTIONS
+```
+
+#### Toggle ESPNOW (disabled by default)
+This config will toggle espnow service for framework. it is mostly useful in mesh network scenarios where small amount of data and interconnections in between nearby radio devices are required.
+Also we can make its use to know network hierarchy of current network i.e. which device connected to which in network 
+```c
+/**
+ * enable/disable esp now feature here
+ */
+// #define ENABLE_ESP_NOW
+```
+
+#### Flash key Settings
+This config used to define flash button pin on device to which switch is connected. Continuous pressing this switch creates flash counts per duration defined. Once switch press continuity reaches counts to its threshold it resets the device to its default settings i.e. all its configs login,wifi,email,mqtt etc will get sets to defaults
+```c
+/**
+ * @define flash key parameters for reset factory
+ */
+#define FLASH_KEY_PIN             D3
+#define FLASH_KEY_PRESS_DURATION  MILLISECOND_DURATION_1000
+#define FLASH_KEY_PRESS_COUNT_THR 5
 ```
