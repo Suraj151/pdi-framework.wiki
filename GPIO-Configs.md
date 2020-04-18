@@ -13,4 +13,26 @@ GPIO configs consist of many gpio operation related parameters as
 
 these all parameters for each gpio are saved in database as gpio config table.
 
-also note that these configs will get excluded if user undefine gpio service from common config file
+#### GPIO Alert Frequency
+In case when device wants to alert user, the frequency of alert can be defined with below two parameters in millisecond format.
+* **GPIO_ALERT_DURATION_FOR_SUCCEED** is used when alert raises continuously and user has already notified successfully by device when it occurred first. its not a good practice to keep continuously notifying user about alert. so device will wait this duration in such continuous alert situation and send next alert after this duration.
+* **GPIO_ALERT_DURATION_FOR_FAILED** Device will wait this duration in continuous alert situation if it failed to notify user about alert.
+
+```c
+#define GPIO_ALERT_DURATION_FOR_SUCCEED 3600000
+#define GPIO_ALERT_DURATION_FOR_FAILED  300000
+```
+
+#### GPIO operation durations
+* **GPIO_OPERATION_DURATION** is gpio scanning (reading, writing) duration. all gpio operation performed every this duration
+* **GPIO_TABLE_UPDATE_DURATION** is gpio data update duration in database
+```c
+/**
+ * @define gpio parameters
+ */
+#define GPIO_OPERATION_DURATION MILLISECOND_DURATION_1000
+#define GPIO_TABLE_UPDATE_DURATION 300000
+```
+
+
+Note that these configs will get excluded if user undefine gpio service from common config file
