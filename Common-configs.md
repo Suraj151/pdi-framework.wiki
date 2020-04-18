@@ -144,3 +144,6 @@ Here we can define how much task scheduler can keep in their task queues. Factor
 #define MAX_FACTORY_RESET_CALLBACKS	MAX_SCHEDULABLE_TASKS
 #define MAX_EVENT_CALLBACK_TASKS	MAX_SCHEDULABLE_TASKS
 ```
+
+
+You can add many other custom common configs which you considered for your application
