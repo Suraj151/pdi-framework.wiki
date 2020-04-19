@@ -18,3 +18,13 @@ MQTT configs are kept in MqttConfig.h file under config folder. this file holds 
 **mqtt_pubsub_configs** is publish / subscribe table which consist
 * Mqtt topic : to which device should publish/subscribe
 * Mqtt QoS & Retain
+
+
+#### Allow MQTT configs from portal
+This defines allow of mqtt settings update from web portal
+```c
+/**
+ * enable/disable mqtt config modification here
+ */
+#define ALLOW_MQTT_CONFIG_MODIFICATION
+```
