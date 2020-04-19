@@ -28,3 +28,16 @@ This defines allow of mqtt settings update from web portal
  */
 #define ALLOW_MQTT_CONFIG_MODIFICATION
 ```
+
+#### Default definitions
+you can edit this parameters as per requirement
+```c
+#define MQTT_DEFAULT_KEEPALIVE  120     /*second*/
+#define MQTT_HOST_CONNECT_TIMEOUT  5    /*second*/
+#define MQTT_DEFAULT_PORT       1883
+#define MQTT_MAX_QOS_LEVEL      2
+#define MQTT_MAX_PUBLISH_TOPIC  2
+#define MQTT_MAX_SUBSCRIBE_TOPIC  MQTT_MAX_PUBLISH_TOPIC
+
+#define MQTT_INITIALIZE_DURATION   MILLISECOND_DURATION_5000
+```
