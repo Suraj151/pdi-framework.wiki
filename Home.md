@@ -1,8 +1,6 @@
-## [Overview](https://github.com/Suraj151/esp8266-framework/wiki/Concept-Overview) 
-***
-
 ## Index
 
+### [Overview](https://github.com/Suraj151/esp8266-framework/wiki/Concept-Overview) 
 ### [Configs](https://github.com/Suraj151/esp8266-framework/wiki/Configs)
 * #### [Common Configs](https://github.com/Suraj151/esp8266-framework/wiki/Common-Configs)
 * #### [Email Configs](https://github.com/Suraj151/esp8266-framework/wiki/Email-Configs)
