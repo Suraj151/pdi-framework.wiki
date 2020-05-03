@@ -12,3 +12,4 @@
 * #### [OTA Configs](https://github.com/Suraj151/esp8266-framework/wiki/OTA-Configs)
 * #### [Server Configs](https://github.com/Suraj151/esp8266-framework/wiki/Server-Configs)
 * #### [WiFi Configs](https://github.com/Suraj151/esp8266-framework/wiki/WiFi-Configs)
+### [Database](https://github.com/Suraj151/esp8266-framework/wiki/Database)
