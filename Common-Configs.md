@@ -21,6 +21,15 @@ To enable/disable mail service in same way use below option
  */
 #define ENABLE_EMAIL_SERVICE
 ```
+
+#### Enable Serial Log (enabled by default)
+```c
+/**
+ * enable/disable serial log
+ */
+#define EW_SERIAL_LOG
+```
+
 #### Toggle Exception Notifier Service (disabled by default)
 We have a exception notifier service which makes use of file system and mail service. whenever exception happens notifier will keep its stack traced data in file system and will send it to user through existing mail channel if mail service is enabled. it is useful in remote application where user can not monitor device exceptions. from received exception we can decode the exception and can find out a immediate solution on it.
 ```c
