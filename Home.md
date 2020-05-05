@@ -13,3 +13,5 @@
 * #### [Server Configs](https://github.com/Suraj151/esp8266-framework/wiki/Server-Configs)
 * #### [WiFi Configs](https://github.com/Suraj151/esp8266-framework/wiki/WiFi-Configs)
 ### [Database](https://github.com/Suraj151/esp8266-framework/wiki/Database)
+### [Service Providers](https://github.com/Suraj151/esp8266-framework/wiki/Service-Providers)
+* #### [HTTP Service](https://github.com/Suraj151/esp8266-framework/wiki/HTTP-Service)
