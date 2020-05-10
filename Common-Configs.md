@@ -29,6 +29,16 @@ To enable/disable mail service in same way use below option
  */
 #define EW_SERIAL_LOG
 ```
+#### Enable auto factory reset on invalid config found (enabled by default)
+This option enables device to set default config if it finds invalid configurations in database. manually it can be achieved by continue pressing flash key on nodemcu like boards for 6-7 seconds. you can set flash key pin and duration in below FLASH_KEY_PIN config. 
+If you are uploading this framework first time on device then obviously factory reset will trigger since framework will not found any valid configuration on new device
+```c
+/**
+ * enable/disable auto factory reset on invalid database config found
+ */
+#define AUTO_FACTORY_RESET_ON_INVALID_CONFIGS
+```
+
 
 #### Toggle Exception Notifier Service (disabled by default)
 We have a exception notifier service which makes use of file system and mail service. whenever exception happens notifier will keep its stack traced data in file system and will send it to user through existing mail channel if mail service is enabled. it is useful in remote application where user can not monitor device exceptions. from received exception we can decode the exception and can find out a immediate solution on it.
