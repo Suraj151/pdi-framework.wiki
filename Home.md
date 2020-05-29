@@ -18,5 +18,6 @@
 * #### [NTP Service](https://github.com/Suraj151/esp8266-framework/wiki/NTP-Service)
 * #### [GPIO Service](https://github.com/Suraj151/esp8266-framework/wiki/GPIO-Service)
 * #### [MQTT Service](https://github.com/Suraj151/esp8266-framework/wiki/MQTT-Service)
+* #### [WiFi Service](https://github.com/Suraj151/esp8266-framework/wiki/WiFi-Service)
 
 ...... Under Development !
