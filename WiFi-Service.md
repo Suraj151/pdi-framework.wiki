@@ -33,5 +33,5 @@ void WiFiServiceProvider::reconfigure_wifi_access_point( void );
 Some handlers are enabled which periodically checks for wifi and internet connectivity so that user need not to worry about those connections in their application. They are automatically taken cared by background scheduler tasks.
 
 The check periods can be configured from [Common Configs](https://github.com/Suraj151/esp8266-framework/wiki/Common-Configs#wifiinternet-connectivity-duration). 
-auto internet connections will act only if [ENABLE_INTERNET_BASED_CONNECTIONS](https://github.com/Suraj151/esp8266-framework/wiki/Common-Configs#toggle-internet-based-connections-disabled-by-default) option enabled. Its useful mostly in case where multiple routers/devices have access point with same ssid and password.
+auto internet based connections will act only if [ENABLE_INTERNET_BASED_CONNECTIONS](https://github.com/Suraj151/esp8266-framework/wiki/Common-Configs#toggle-internet-based-connections-disabled-by-default) option enabled. Its useful mostly in case where multiple routers/devices have access point with same ssid and password.
 
