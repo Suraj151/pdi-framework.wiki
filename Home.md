@@ -20,5 +20,6 @@
 * #### [MQTT Service](https://github.com/Suraj151/esp8266-framework/wiki/MQTT-Service)
 * #### [WiFi Service](https://github.com/Suraj151/esp8266-framework/wiki/WiFi-Service)
 * #### [Event Service](https://github.com/Suraj151/esp8266-framework/wiki/Event-Service)
+* #### [OTA Service](https://github.com/Suraj151/esp8266-framework/wiki/OTA-Service)
 
 ...... Under Development !
