@@ -2,7 +2,7 @@
 
 GPIO configs consist of many gpio operation related parameters as
 
-* **gpio modes** : the mode in which corresponding gpio is operating like **OFF**, **DIGITAL_WRITE**, **DIGITAL_READ**, **ANALOG_WRITE**, **ANALOG_READ**
+* **gpio modes** : the mode in which corresponding gpio is operating like **OFF**, **DIGITAL_WRITE**, **DIGITAL_READ**, **DIGITAL_BLINK**, **ANALOG_WRITE**, **ANALOG_READ**
 * **gpio readings** : will keep the gpio actual reading values
 * **gpio alert comparators** : comparators like **EQUAL**, **GREATER_THAN**, **LESS_THAN** are assigned to gpios if the gpio is enabled.
 * **gpio alert channel** : alert channels are those which are to signal the user about gpio has matched alert condition set by them. alert condition uses alert comparators and alert values set by users for particular gpio to check whether gpio reading are satisfying alert condition. currently only **Email** as alert channel is supported.
