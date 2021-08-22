@@ -4,14 +4,16 @@ The GPIO service is the main region of interest as it enables device to be monit
 GPIO naming conventions are given by their function i.e. digital pin uses D+pin number and analog A+pin number. So D0 is 0 numbered digital pin on nodemcu boards.
 
 ### GPIO Modes
-GPIO work in any one of below available modes. By default all GPIO set to OFF (0) mode. ANALOG_READ (4) mode available only for analog pin.
+GPIO work in any one of below available modes. By default all GPIO set to OFF (0) mode. ANALOG_READ (5) mode available only for analog pin.
 ```c
 enum GPIO_MODE {
   OFF=0,
-  DIGITAL_WRITE=1,
-  DIGITAL_READ=2,
-  ANALOG_WRITE=3,
-  ANALOG_READ=4
+  DIGITAL_WRITE=1,  // direction => out, value for this mode are 1(HIGH) and 0(LOW)
+  DIGITAL_READ=2,   // direction => in
+  DIGITAL_BLINK=3,  // direction => out, value for this mode is in millisecond. you can apply blink duration with this mode
+  ANALOG_WRITE=4,   // direction => out, value for this mode are written on pin as pwm value (analog write)
+  ANALOG_READ=5,    // direction => in
+  GPIO_MODE_MAX
 };
 ```
 You can easily set GPIO mode from portal.
