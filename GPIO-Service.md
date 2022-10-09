@@ -172,7 +172,9 @@ You can control gpio locally without having remote server setup. just from above
 ### GPIO Alerts
 GPIO alerts are provided to get notified on specific condition met. from local server GPIO alert conditions can be set in GPIO alert control from above gpio menu section. 
 conditions are specified in between pin name and **?** mark in panel.
-and Alert channel can be selected next to it. for now only one alert channel is available i.e. **MAIL** as shown in below snap
+and Alert channel can be selected next to it. 
+
+for now only two alert channels are available i.e. **MAIL**,**HTTPSERVER**  as shown in below snap
 
 **Note** for digital pin gpio should be in DIGITAL_READ mode and for analog it will always be in ANALOG_READ mode
 
